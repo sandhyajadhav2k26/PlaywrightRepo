@@ -10,4 +10,5 @@ test('prac',async({page})=>{
     await expect(page.locator('#male')).not.toBeChecked();
     page.pause();
     
+    console.log("speedway launch" );
 });
